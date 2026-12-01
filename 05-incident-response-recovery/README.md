@@ -22,7 +22,7 @@ Use the [business impact analysis](../01-governance-risk/README.md#mandate-and-a
 
 ## Exercises and improvement
 
-- [ ] Run an incident tabletop and assign corrective actions
+- [x] [Run an incident tabletop and assign corrective actions](ransomware-tabletop-exercise.md)
 - [ ] Review incidents and track lessons to closure
 
 ## Primary references
