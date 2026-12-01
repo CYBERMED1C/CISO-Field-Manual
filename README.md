@@ -2,6 +2,11 @@
 
 A checklist for building a cybersecurity program from scratch.
 
+> [!IMPORTANT]
+> **TLP:CLEAR**
+>
+> All included data was obtained from publicly available sources.
+
 ## Added today
 
 **2026-11-30** · [Ransomware tabletop exercise](05-incident-response-recovery/ransomware-tabletop-exercise.md) · Rehearse containment, communications, and a clean restore.
