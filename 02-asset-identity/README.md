@@ -1,0 +1,30 @@
+# Asset and Identity Management
+
+**Milestone** · Critical assets and data have owners. Privileged accounts use phishing-resistant MFA and have a tested recovery process.
+
+## Asset and data inventory
+
+- [ ] Inventory devices, workloads, cloud accounts, and SaaS
+- [ ] Assign asset owners and criticality
+- [ ] Map sensitive data stores and flows
+- [ ] Set data classification, retention, and disposal rules
+
+## Authentication and privileged access
+
+- [ ] Inventory workforce, privileged, and workload identities
+- [ ] Enforce phishing-resistant MFA for privileged access
+- [ ] Protect account recovery and emergency access
+- [ ] Extend phishing-resistant MFA to the workforce
+- [ ] Define least privilege and privileged access workflows
+
+## Access lifecycle
+
+- [ ] Set up onboarding, role changes, and offboarding
+- [ ] Review access on a recurring schedule
+- [ ] Manage service accounts and workload identities
+
+## Primary references
+
+- [NIST Digital Identity Guidelines on authentication and authenticator management](https://pages.nist.gov/800-63-4/sp800-63b.html)
+- [CISA guidance on implementing phishing-resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf)
+- [CIS Controls v8.1](https://www.cisecurity.org/controls/v8-1) · Controls 1–3 and 5–6

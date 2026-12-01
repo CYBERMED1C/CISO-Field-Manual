@@ -1,0 +1,31 @@
+# Incident Response and Recovery
+
+**Milestone** · The response team completes a tabletop and restores a critical service from a clean backup within its recovery targets.
+
+## Incident readiness and response
+
+- [ ] Assign incident command, responders, and escalation paths
+- [ ] Set incident severity and declaration criteria
+- [ ] Preserve evidence and record response decisions
+- [ ] Define containment and eradication procedures
+- [ ] Draft a ransomware playbook
+- [ ] Draft an account compromise playbook
+
+## Communication and recovery
+
+- [ ] Plan notifications for leadership, customers, and regulators
+- [ ] Set recovery time and recovery point objectives
+- [ ] Protect and isolate backup copies
+- [ ] Test a clean restore and authorize return to service
+
+## Exercises and improvement
+
+- [ ] Run an incident tabletop and assign corrective actions
+- [ ] Review incidents and track lessons to closure
+
+## Primary references
+
+- [NIST SP 800-61 Rev. 3 on incident response](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- [NIST SP 800-34 Rev. 1 on contingency planning](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)
+- [CISA and partners' #StopRansomware Guide](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf)
+- [CIS Controls v8.1](https://www.cisecurity.org/controls/v8-1) · Controls 11 and 17
