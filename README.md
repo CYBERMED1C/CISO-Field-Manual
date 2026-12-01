@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-11-30 · Incident Response and Recovery
 
 - [Ransomware tabletop exercise](05-incident-response-recovery/ransomware-tabletop-exercise.md) · Rehearse containment, communications, and a clean restore.
+- [Incident command and escalation](05-incident-response-recovery/incident-command-and-escalation.md) · Assign decision owners, test paging, and rehearse handoffs.
 
 ## First 90 days
 

@@ -4,7 +4,7 @@
 
 ## Incident readiness and response
 
-- [ ] Assign incident command, responders, and escalation paths
+- [x] [Assign incident command, responders, and escalation paths](incident-command-and-escalation.md)
 - [ ] Set incident severity and declaration criteria
 - [ ] Preserve evidence and record response decisions
 - [ ] Define containment and eradication procedures
