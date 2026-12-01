@@ -13,6 +13,8 @@
 
 ## Communication and recovery
 
+Use the [business impact analysis](../01-governance-risk/README.md#mandate-and-accountability) to set restore priorities.
+
 - [ ] Plan notifications for leadership, customers, and regulators
 - [ ] Set recovery time and recovery point objectives
 - [ ] Protect and isolate backup copies

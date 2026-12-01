@@ -2,6 +2,7 @@
 
 - **Owner** · [Accountable role]
 - **Published** · [YYYY-MM-DD]
+- **Last updated** · [YYYY-MM-DD]
 
 ## Why it matters
 

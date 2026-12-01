@@ -18,7 +18,9 @@
 
 ## Supplier oversight and exit
 
-- [ ] Limit and review third-party access
+Use the [recurring access review in 02](../02-asset-identity/README.md#access-lifecycle) for third-party accounts.
+
+- [ ] Assign a sponsor and set an expiry date for third-party access
 - [ ] Reassess high-risk suppliers and track remediation
 - [ ] Revoke access and verify data return or deletion at exit
 

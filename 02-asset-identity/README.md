@@ -20,7 +20,7 @@
 ## Access lifecycle
 
 - [ ] Set up onboarding, role changes, and offboarding
-- [ ] Review access on a recurring schedule
+- [ ] Review access on a recurring schedule, including third-party accounts
 - [ ] Manage service accounts and workload identities
 
 ## Primary references

@@ -4,13 +4,13 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
-**2026-11-30** · Published the milestone outlines and daily note template.
+**2026-11-30** · Published the milestone outlines and refined the daily guide template.
 
 ## First 90 days
 
 | Target | Milestone |
 | --- | --- |
-| Day 30 | Approve the security charter, identify critical services, require MFA for privileged access, and verify one critical restore. |
+| Day 30 | Approve the security charter, assess the impact of downtime for critical services, require phishing-resistant MFA for privileged access, and verify one critical restore. |
 | Day 60 | Roll out endpoint and patch baselines, collect priority logs, and assign owners to high-risk suppliers. |
 | Day 90 | Exercise incident response and recovery, review control coverage, and agree on the next quarter's risk priorities. |
 
@@ -23,4 +23,4 @@ A checklist for building a cybersecurity program from scratch.
 5. [Incident Response and Recovery](05-incident-response-recovery/README.md)
 6. [Culture and Vendors](06-culture-vendors/README.md)
 
-The section checkboxes track published notes. [Daily note template](templates/daily-note.md)
+Each checked topic links to its published implementation guide. [Daily guide template](templates/daily-note.md)
