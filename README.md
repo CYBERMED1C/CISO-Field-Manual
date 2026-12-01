@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Ransomware tabletop exercise](05-incident-response-recovery/ransomware-tabletop-exercise.md) · Rehearse containment, communications, and a clean restore.
 - [Incident command and escalation](05-incident-response-recovery/incident-command-and-escalation.md) · Assign decision owners, test paging, and rehearse handoffs.
+- [Incident severity and declaration](05-incident-response-recovery/incident-severity-and-declaration.md) · Set triggers for declaring, prioritizing, and escalating incidents.
 
 ## First 90 days
 

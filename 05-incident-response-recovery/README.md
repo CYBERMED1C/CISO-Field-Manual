@@ -5,7 +5,7 @@
 ## Incident readiness and response
 
 - [x] [Assign incident command, responders, and escalation paths](incident-command-and-escalation.md)
-- [ ] Set incident severity and declaration criteria
+- [x] [Set incident severity and declaration criteria](incident-severity-and-declaration.md)
 - [ ] Preserve evidence and record response decisions
 - [ ] Define containment and eradication procedures
 - [ ] Draft a ransomware playbook
