@@ -6,7 +6,7 @@
 
 - [x] [Define the security charter and executive sponsorship](security-charter-and-executive-sponsorship.md)
 - [x] [Run a business impact analysis for critical services, covering ownership, dependencies, and the impact of downtime](business-impact-analysis-for-critical-services.md)
-- [ ] Assign decision rights and risk owners
+- [x] [Assign decision rights and risk owners](risk-owners-and-decision-rights.md)
 - [ ] Set the policy review and approval process
 
 ## Risk and obligations
