@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-01 · Governance and Risk
+
+- [Security charter and executive sponsorship](01-governance-risk/security-charter-and-executive-sponsorship.md) · Give leadership a clear mandate, funding route, and review cadence.
+
 ### 2026-11-30 · Incident Response and Recovery
 
 - [Ransomware tabletop exercise](05-incident-response-recovery/ransomware-tabletop-exercise.md) · Rehearse containment, communications, and a clean restore.
