@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-01 · Governance and Risk
 
 - [Security charter and executive sponsorship](01-governance-risk/security-charter-and-executive-sponsorship.md) · Give leadership a clear mandate, funding route, and review cadence.
+- [Business impact analysis for critical services](01-governance-risk/business-impact-analysis-for-critical-services.md) · Map downtime impacts, dependencies, and recovery targets.
 
 ### 2026-11-30 · Incident Response and Recovery
 

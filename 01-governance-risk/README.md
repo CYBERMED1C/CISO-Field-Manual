@@ -5,7 +5,7 @@
 ## Mandate and accountability
 
 - [x] [Define the security charter and executive sponsorship](security-charter-and-executive-sponsorship.md)
-- [ ] Run a business impact analysis for critical services, covering ownership, dependencies, and the impact of downtime
+- [x] [Run a business impact analysis for critical services, covering ownership, dependencies, and the impact of downtime](business-impact-analysis-for-critical-services.md)
 - [ ] Assign decision rights and risk owners
 - [ ] Set the policy review and approval process
 
