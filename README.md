@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-02 · Asset and Identity Management
+
+- [Workforce, privileged, and workload identity inventory](02-asset-identity/workforce-privileged-and-workload-identity-inventory.md) · Reconcile account owners, entitlements, and credential dependencies.
+
 ### 2026-12-01 · Governance and Risk
 
 - [Security charter and executive sponsorship](01-governance-risk/security-charter-and-executive-sponsorship.md) · Give leadership a clear mandate, funding route, and review cadence.
