@@ -12,7 +12,7 @@
 ## Authentication and privileged access
 
 - [x] [Inventory workforce, privileged, and workload identities](workforce-privileged-and-workload-identity-inventory.md)
-- [ ] Enforce phishing-resistant MFA for privileged access
+- [x] [Enforce phishing-resistant MFA for privileged access](phishing-resistant-mfa-for-privileged-access.md)
 - [x] [Protect account recovery and emergency access](account-recovery-and-emergency-access.md)
 - [ ] Extend phishing-resistant MFA to the workforce
 - [ ] Define least privilege and privileged access workflows

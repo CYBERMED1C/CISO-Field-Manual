@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Workforce, privileged, and workload identity inventory](02-asset-identity/workforce-privileged-and-workload-identity-inventory.md) · Reconcile account owners, entitlements, and credential dependencies.
 - [Account recovery and emergency administrative access](02-asset-identity/account-recovery-and-emergency-access.md) · Verify factor recovery, test emergency sign-in, and monitor usage.
+- [Phishing-resistant MFA for privileged access](02-asset-identity/phishing-resistant-mfa-for-privileged-access.md) · Enforce approved methods and test every administrative sign-in path.
 
 ### 2026-12-01 · Governance and Risk
 
