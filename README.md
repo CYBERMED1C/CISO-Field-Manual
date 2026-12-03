@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-02 · Asset and Identity Management
 
 - [Workforce, privileged, and workload identity inventory](02-asset-identity/workforce-privileged-and-workload-identity-inventory.md) · Reconcile account owners, entitlements, and credential dependencies.
+- [Account recovery and emergency administrative access](02-asset-identity/account-recovery-and-emergency-access.md) · Verify factor recovery, test emergency sign-in, and monitor usage.
 
 ### 2026-12-01 · Governance and Risk
 
