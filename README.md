@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-03 · Incident Response and Recovery
+
+- [Recovery time and recovery point objectives](05-incident-response-recovery/recovery-time-and-recovery-point-objectives.md) · Set time and data-loss targets and measure them in a recovery exercise.
+
 ### 2026-12-02 · Asset and Identity Management
 
 - [Workforce, privileged, and workload identity inventory](02-asset-identity/workforce-privileged-and-workload-identity-inventory.md) · Reconcile account owners, entitlements, and credential dependencies.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Security charter and executive sponsorship](01-governance-risk/security-charter-and-executive-sponsorship.md) · Give leadership a clear mandate, funding route, and review cadence.
 - [Business impact analysis for critical services](01-governance-risk/business-impact-analysis-for-critical-services.md) · Map downtime impacts, dependencies, and recovery targets.
 - [Risk owners and decision rights](01-governance-risk/risk-owners-and-decision-rights.md) · Assign risk accountability, approval limits, and review deadlines.
-
-### 2026-11-30 · Incident Response and Recovery
-
-- [Ransomware tabletop exercise](05-incident-response-recovery/ransomware-tabletop-exercise.md) · Rehearse containment, communications, and a clean restore.
-- [Incident command and escalation](05-incident-response-recovery/incident-command-and-escalation.md) · Assign decision owners, test paging, and rehearse handoffs.
-- [Incident severity and declaration](05-incident-response-recovery/incident-severity-and-declaration.md) · Set triggers for declaring, prioritizing, and escalating incidents.
 
 ## First 90 days
 

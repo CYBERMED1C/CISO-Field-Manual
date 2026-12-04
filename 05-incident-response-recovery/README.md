@@ -16,7 +16,7 @@
 Use the [business impact analysis](../01-governance-risk/README.md#mandate-and-accountability) to set restore priorities.
 
 - [ ] Plan notifications for leadership, customers, and regulators
-- [ ] Set recovery time and recovery point objectives
+- [x] [Set recovery time and recovery point objectives](recovery-time-and-recovery-point-objectives.md)
 - [ ] Protect and isolate backup copies
 - [ ] Test a clean restore and authorize return to service
 
