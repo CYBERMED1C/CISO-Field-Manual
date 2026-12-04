@@ -18,7 +18,7 @@ Use the [business impact analysis](../01-governance-risk/README.md#mandate-and-a
 - [ ] Plan notifications for leadership, customers, and regulators
 - [x] [Set recovery time and recovery point objectives](recovery-time-and-recovery-point-objectives.md)
 - [x] [Protect and isolate backup copies](protect-and-isolate-backup-copies.md)
-- [ ] Test a clean restore and authorize return to service
+- [x] [Test a clean restore and authorize return to service](clean-restore-and-return-to-service.md)
 
 ## Exercises and improvement
 

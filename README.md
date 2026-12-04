@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Recovery time and recovery point objectives](05-incident-response-recovery/recovery-time-and-recovery-point-objectives.md) · Set time and data-loss targets and measure them in a recovery exercise.
 - [Protect and isolate backup copies](05-incident-response-recovery/protect-and-isolate-backup-copies.md) · Maintain an independent backup and verify its protection, freshness, and readability.
+- [Clean restore and return to service](05-incident-response-recovery/clean-restore-and-return-to-service.md) · Test a trusted restore and require evidence before bringing the service back.
 
 ### 2026-12-02 · Asset and Identity Management
 
