@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-04 · Technical Defenses
+
+- [Device management and disk encryption](03-technical-defenses/device-management-and-disk-encryption.md) · Verify enrollment, storage protection, and recovery before granting sensitive access.
+
 ### 2026-12-03 · Incident Response and Recovery
 
 - [Recovery time and recovery point objectives](05-incident-response-recovery/recovery-time-and-recovery-point-objectives.md) · Set time and data-loss targets and measure them in a recovery exercise.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Workforce, privileged, and workload identity inventory](02-asset-identity/workforce-privileged-and-workload-identity-inventory.md) · Reconcile account owners, entitlements, and credential dependencies.
 - [Account recovery and emergency administrative access](02-asset-identity/account-recovery-and-emergency-access.md) · Verify factor recovery, test emergency sign-in, and monitor usage.
 - [Phishing-resistant MFA for privileged access](02-asset-identity/phishing-resistant-mfa-for-privileged-access.md) · Enforce approved methods and test every administrative sign-in path.
-
-### 2026-12-01 · Governance and Risk
-
-- [Security charter and executive sponsorship](01-governance-risk/security-charter-and-executive-sponsorship.md) · Give leadership a clear mandate, funding route, and review cadence.
-- [Business impact analysis for critical services](01-governance-risk/business-impact-analysis-for-critical-services.md) · Map downtime impacts, dependencies, and recovery targets.
-- [Risk owners and decision rights](01-governance-risk/risk-owners-and-decision-rights.md) · Assign risk accountability, approval limits, and review deadlines.
 
 ## First 90 days
 

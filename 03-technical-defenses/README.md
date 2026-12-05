@@ -6,7 +6,7 @@
 
 - [ ] Deploy endpoint protection and verify coverage
 - [ ] Define hardened build baselines and monitor configuration drift
-- [ ] Require device management and disk encryption
+- [x] [Require device management and disk encryption](device-management-and-disk-encryption.md)
 - [ ] Set patch deadlines and an emergency patch process
 - [ ] Prioritize vulnerabilities by exposure and business impact
 
