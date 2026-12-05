@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Device management and disk encryption](03-technical-defenses/device-management-and-disk-encryption.md) · Verify enrollment, storage protection, and recovery before granting sensitive access.
 - [Hardened build baselines and configuration drift](03-technical-defenses/hardened-build-baselines-and-configuration-drift.md) · Version secure settings, stage changes, and test drift detection.
+- [Endpoint protection and coverage](03-technical-defenses/endpoint-protection-and-coverage.md) · Measure effective coverage and verify that alerts reach responders.
 
 ### 2026-12-03 · Incident Response and Recovery
 

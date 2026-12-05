@@ -4,7 +4,7 @@
 
 ## Endpoint and vulnerability management
 
-- [ ] Deploy endpoint protection and verify coverage
+- [x] [Deploy endpoint protection and verify coverage](endpoint-protection-and-coverage.md)
 - [x] [Define hardened build baselines and monitor configuration drift](hardened-build-baselines-and-configuration-drift.md)
 - [x] [Require device management and disk encryption](device-management-and-disk-encryption.md)
 - [ ] Set patch deadlines and an emergency patch process
