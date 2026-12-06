@@ -4,7 +4,7 @@
 
 ## Logging foundations
 
-- [ ] Define priority log sources, owners, and collection coverage
+- [x] [Define priority log sources, owners, and collection coverage](priority-log-sources-and-collection-coverage.md)
 - [ ] Centralize identity, endpoint, cloud, and network logs
 - [ ] Set log retention, access, and integrity rules
 - [ ] Monitor log ingestion and clock synchronization
