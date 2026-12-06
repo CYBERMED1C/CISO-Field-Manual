@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-05 · Monitoring and Detection
 
 - [Priority log sources and collection coverage](04-monitoring-detection/priority-log-sources-and-collection-coverage.md) · Assign log owners and verify the events critical services need.
+- [Centralize identity, endpoint, cloud, and network logs](04-monitoring-detection/centralize-identity-endpoint-cloud-and-network-logs.md) · Test event delivery, correlation, and recovery for missing feeds.
 
 ### 2026-12-04 · Technical Defenses
 
