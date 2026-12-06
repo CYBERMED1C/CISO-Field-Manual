@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Priority log sources and collection coverage](04-monitoring-detection/priority-log-sources-and-collection-coverage.md) · Assign log owners and verify the events critical services need.
 - [Centralize identity, endpoint, cloud, and network logs](04-monitoring-detection/centralize-identity-endpoint-cloud-and-network-logs.md) · Test event delivery, correlation, and recovery for missing feeds.
+- [Log retention, access, and integrity rules](04-monitoring-detection/log-retention-access-and-integrity.md) · Set retention windows, restrict access, and verify evidence retrieval.
 
 ### 2026-12-04 · Technical Defenses
 

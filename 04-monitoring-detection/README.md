@@ -6,7 +6,7 @@
 
 - [x] [Define priority log sources, owners, and collection coverage](priority-log-sources-and-collection-coverage.md)
 - [x] [Centralize identity, endpoint, cloud, and network logs](centralize-identity-endpoint-cloud-and-network-logs.md)
-- [ ] Set log retention, access, and integrity rules
+- [x] [Set log retention, access, and integrity rules](log-retention-access-and-integrity.md)
 - [ ] Monitor log ingestion and clock synchronization
 
 ## Detection design
