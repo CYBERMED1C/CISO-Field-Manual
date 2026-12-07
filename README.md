@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-06 · Culture and Vendors
+
+- [Inventory and tier cybersecurity suppliers](06-culture-vendors/supplier-inventory-and-tiering.md) · Map service dependencies, assign owners, and prioritize supplier reviews.
+
 ### 2026-12-05 · Monitoring and Detection
 
 - [Priority log sources and collection coverage](04-monitoring-detection/priority-log-sources-and-collection-coverage.md) · Assign log owners and verify the events critical services need.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Device management and disk encryption](03-technical-defenses/device-management-and-disk-encryption.md) · Verify enrollment, storage protection, and recovery before granting sensitive access.
 - [Hardened build baselines and configuration drift](03-technical-defenses/hardened-build-baselines-and-configuration-drift.md) · Version secure settings, stage changes, and test drift detection.
 - [Endpoint protection and coverage](03-technical-defenses/endpoint-protection-and-coverage.md) · Measure effective coverage and verify that alerts reach responders.
-
-### 2026-12-03 · Incident Response and Recovery
-
-- [Recovery time and recovery point objectives](05-incident-response-recovery/recovery-time-and-recovery-point-objectives.md) · Set time and data-loss targets and measure them in a recovery exercise.
-- [Protect and isolate backup copies](05-incident-response-recovery/protect-and-isolate-backup-copies.md) · Maintain an independent backup and verify its protection, freshness, and readability.
-- [Clean restore and return to service](05-incident-response-recovery/clean-restore-and-return-to-service.md) · Test a trusted restore and require evidence before bringing the service back.
 
 ## First 90 days
 
