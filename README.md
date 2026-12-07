@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-06 · Culture and Vendors
 
 - [Inventory and tier cybersecurity suppliers](06-culture-vendors/supplier-inventory-and-tiering.md) · Map service dependencies, assign owners, and prioritize supplier reviews.
+- [Assess supplier security before purchase or access](06-culture-vendors/prepurchase-supplier-security-assessment.md) · Check in-scope evidence and verify approval before access or activation.
 
 ### 2026-12-05 · Monitoring and Detection
 

@@ -13,7 +13,7 @@
 ## Supplier intake
 
 - [x] [Inventory and tier vendors, contractors, and software providers](supplier-inventory-and-tiering.md)
-- [ ] Assess suppliers before purchase or granting access
+- [x] [Assess suppliers before purchase or granting access](prepurchase-supplier-security-assessment.md)
 - [ ] Set contract terms for security and incident notice
 
 ## Supplier oversight and exit
