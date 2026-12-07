@@ -14,7 +14,7 @@
 
 - [x] [Inventory and tier vendors, contractors, and software providers](supplier-inventory-and-tiering.md)
 - [x] [Assess suppliers before purchase or granting access](prepurchase-supplier-security-assessment.md)
-- [ ] Set contract terms for security and incident notice
+- [x] [Set contract terms for security and incident notice](supplier-security-contract-terms-and-incident-notice.md)
 
 ## Supplier oversight and exit
 
