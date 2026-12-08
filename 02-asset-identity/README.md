@@ -4,7 +4,7 @@
 
 ## Asset and data inventory
 
-- [ ] Inventory devices, workloads, cloud accounts, and SaaS
+- [x] [Inventory devices, workloads, cloud accounts, and SaaS](inventory-devices-workloads-cloud-accounts-and-saas.md)
 - [ ] Assign asset owners and criticality
 - [ ] Map sensitive data stores and flows
 - [ ] Set data classification, retention, and disposal rules

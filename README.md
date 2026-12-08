@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-07 · Asset and Identity Management
+
+- [Inventory devices, workloads, cloud accounts, and SaaS](02-asset-identity/inventory-devices-workloads-cloud-accounts-and-saas.md) · Reconcile asset sources and verify collection and lifecycle coverage.
+
 ### 2026-12-06 · Culture and Vendors
 
 - [Inventory and tier cybersecurity suppliers](06-culture-vendors/supplier-inventory-and-tiering.md) · Map service dependencies, assign owners, and prioritize supplier reviews.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Priority log sources and collection coverage](04-monitoring-detection/priority-log-sources-and-collection-coverage.md) · Assign log owners and verify the events critical services need.
 - [Centralize identity, endpoint, cloud, and network logs](04-monitoring-detection/centralize-identity-endpoint-cloud-and-network-logs.md) · Test event delivery, correlation, and recovery for missing feeds.
 - [Log retention, access, and integrity rules](04-monitoring-detection/log-retention-access-and-integrity.md) · Set retention windows, restrict access, and verify evidence retrieval.
-
-### 2026-12-04 · Technical Defenses
-
-- [Device management and disk encryption](03-technical-defenses/device-management-and-disk-encryption.md) · Verify enrollment, storage protection, and recovery before granting sensitive access.
-- [Hardened build baselines and configuration drift](03-technical-defenses/hardened-build-baselines-and-configuration-drift.md) · Version secure settings, stage changes, and test drift detection.
-- [Endpoint protection and coverage](03-technical-defenses/endpoint-protection-and-coverage.md) · Measure effective coverage and verify that alerts reach responders.
 
 ## First 90 days
 
