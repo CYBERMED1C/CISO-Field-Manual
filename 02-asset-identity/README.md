@@ -6,7 +6,7 @@
 
 - [x] [Inventory devices, workloads, cloud accounts, and SaaS](inventory-devices-workloads-cloud-accounts-and-saas.md)
 - [x] [Assign asset owners and criticality](assign-asset-owners-and-criticality.md)
-- [ ] Map sensitive data stores and flows
+- [x] [Map sensitive data stores and flows](map-sensitive-data-stores-and-flows.md)
 - [ ] Set data classification, retention, and disposal rules
 
 ## Authentication and privileged access
