@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-07 · Asset and Identity Management
 
 - [Inventory devices, workloads, cloud accounts, and SaaS](02-asset-identity/inventory-devices-workloads-cloud-accounts-and-saas.md) · Reconcile asset sources and verify collection and lifecycle coverage.
+- [Assign asset owners and criticality](02-asset-identity/assign-asset-owners-and-criticality.md) · Set accountable roles and use business impact to prioritize shared dependencies.
 
 ### 2026-12-06 · Culture and Vendors
 
