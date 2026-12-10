@@ -8,7 +8,7 @@
 - [x] [Define hardened build baselines and monitor configuration drift](hardened-build-baselines-and-configuration-drift.md)
 - [x] [Require device management and disk encryption](device-management-and-disk-encryption.md)
 - [ ] Set patch deadlines and an emergency patch process
-- [ ] Prioritize vulnerabilities by exposure and business impact
+- [x] [Prioritize vulnerabilities by exposure and business impact](prioritize-vulnerabilities-by-exposure-and-business-impact.md)
 
 ## Network, cloud, and email
 
