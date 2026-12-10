@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Prioritize vulnerabilities by exposure and business impact](03-technical-defenses/prioritize-vulnerabilities-by-exposure-and-business-impact.md) · Use confirmed applicability, exposure, and service impact to route remediation.
 - [Patch deadlines and emergency change](03-technical-defenses/patch-deadlines-and-emergency-patch-process.md) · Set remediation clocks, stage updates, and verify which assets are fixed.
+- [Reduce internet-facing exposure and segment networks](03-technical-defenses/reduce-internet-facing-exposure-and-segment-networks.md) · Remove unnecessary ingress and test traffic boundaries for critical services.
 
 ### 2026-12-07 · Asset and Identity Management
 

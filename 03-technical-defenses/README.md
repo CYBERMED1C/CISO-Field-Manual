@@ -12,7 +12,7 @@
 
 ## Network, cloud, and email
 
-- [ ] Reduce internet-facing exposure and segment networks
+- [x] [Reduce internet-facing exposure and segment networks](reduce-internet-facing-exposure-and-segment-networks.md)
 - [ ] Protect remote access and administrative paths
 - [ ] Harden cloud accounts and SaaS tenants
 - [ ] Protect email domains with SPF, DKIM, and DMARC
