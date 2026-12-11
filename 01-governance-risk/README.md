@@ -12,7 +12,7 @@
 ## Risk and obligations
 
 - [ ] Scope legal, contractual, and audit obligations, including HIPAA, GDPR, and SOC 2 where relevant
-- [ ] Set risk appetite and build a risk register
+- [x] [Set risk appetite and build a risk register](set-risk-appetite-and-build-a-risk-register.md)
 - [ ] Document current and target NIST CSF profiles
 - [ ] Rank threat scenarios and approve risk treatment
 

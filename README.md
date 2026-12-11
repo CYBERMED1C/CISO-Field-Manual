@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-10 · Governance and Risk
+
+- [Set risk appetite and build a risk register](01-governance-risk/set-risk-appetite-and-build-a-risk-register.md) · Translate business limits into thresholds and register decisions.
+
 ### 2026-12-09 · Technical Defenses
 
 - [Prioritize vulnerabilities by exposure and business impact](03-technical-defenses/prioritize-vulnerabilities-by-exposure-and-business-impact.md) · Use confirmed applicability, exposure, and service impact to route remediation.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Inventory devices, workloads, cloud accounts, and SaaS](02-asset-identity/inventory-devices-workloads-cloud-accounts-and-saas.md) · Reconcile asset sources and verify collection and lifecycle coverage.
 - [Assign asset owners and criticality](02-asset-identity/assign-asset-owners-and-criticality.md) · Set accountable roles and use business impact to prioritize shared dependencies.
 - [Map sensitive data stores and flows](02-asset-identity/map-sensitive-data-stores-and-flows.md) · Trace sensitive records, copies, and transfers and verify the approved destinations.
-
-### 2026-12-06 · Culture and Vendors
-
-- [Inventory and tier cybersecurity suppliers](06-culture-vendors/supplier-inventory-and-tiering.md) · Map service dependencies, assign owners, and prioritize supplier reviews.
-- [Assess supplier security before purchase or access](06-culture-vendors/prepurchase-supplier-security-assessment.md) · Check in-scope evidence and verify approval before access or activation.
-- [Set supplier security terms and incident notice](06-culture-vendors/supplier-security-contract-terms-and-incident-notice.md) · Agree on notice triggers, recovery expectations, and evidence at exit.
 
 ## First 90 days
 
