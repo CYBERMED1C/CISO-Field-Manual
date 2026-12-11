@@ -13,6 +13,7 @@ A checklist for building a cybersecurity program from scratch.
 
 - [Set risk appetite and build a risk register](01-governance-risk/set-risk-appetite-and-build-a-risk-register.md) · Translate business limits into thresholds and register decisions.
 - [Rank threat scenarios and approve risk treatment](01-governance-risk/rank-threat-scenarios-and-approve-risk-treatment.md) · Prioritize likely business harm and verify that approved responses become work.
+- [Define risk acceptance and exception reviews](01-governance-risk/risk-acceptance-and-exception-reviews.md) · Verify temporary safeguards, renewals, and closure evidence.
 
 ### 2026-12-09 · Technical Defenses
 

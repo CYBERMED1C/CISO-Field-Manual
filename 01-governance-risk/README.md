@@ -20,7 +20,7 @@
 
 - [ ] Plan the security budget, staffing, and external coverage
 - [ ] Set security metrics and executive reporting cadence
-- [ ] Define risk acceptance and exception reviews
+- [x] [Define risk acceptance and exception reviews](risk-acceptance-and-exception-reviews.md)
 - [ ] Collect control evidence and track audit findings to closure
 
 ## Primary references
