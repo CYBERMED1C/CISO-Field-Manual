@@ -9,6 +9,10 @@ A checklist for building a cybersecurity program from scratch.
 
 ## Added today
 
+### 2026-12-11 · Monitoring and Detection
+
+- [Develop alerts for credential abuse and privileged changes](04-monitoring-detection/alerts-for-credential-abuse-and-privileged-changes.md) · Link identity and service audit events to an actionable alert.
+
 ### 2026-12-10 · Governance and Risk
 
 - [Set risk appetite and build a risk register](01-governance-risk/set-risk-appetite-and-build-a-risk-register.md) · Translate business limits into thresholds and register decisions.
@@ -20,12 +24,6 @@ A checklist for building a cybersecurity program from scratch.
 - [Prioritize vulnerabilities by exposure and business impact](03-technical-defenses/prioritize-vulnerabilities-by-exposure-and-business-impact.md) · Use confirmed applicability, exposure, and service impact to route remediation.
 - [Patch deadlines and emergency change](03-technical-defenses/patch-deadlines-and-emergency-patch-process.md) · Set remediation clocks, stage updates, and verify which assets are fixed.
 - [Reduce internet-facing exposure and segment networks](03-technical-defenses/reduce-internet-facing-exposure-and-segment-networks.md) · Remove unnecessary ingress and test traffic boundaries for critical services.
-
-### 2026-12-07 · Asset and Identity Management
-
-- [Inventory devices, workloads, cloud accounts, and SaaS](02-asset-identity/inventory-devices-workloads-cloud-accounts-and-saas.md) · Reconcile asset sources and verify collection and lifecycle coverage.
-- [Assign asset owners and criticality](02-asset-identity/assign-asset-owners-and-criticality.md) · Set accountable roles and use business impact to prioritize shared dependencies.
-- [Map sensitive data stores and flows](02-asset-identity/map-sensitive-data-stores-and-flows.md) · Trace sensitive records, copies, and transfers and verify the approved destinations.
 
 ## First 90 days
 

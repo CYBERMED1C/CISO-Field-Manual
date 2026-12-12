@@ -11,7 +11,7 @@
 
 ## Detection design
 
-- [ ] Develop alerts for credential abuse and privileged changes
+- [x] [Develop alerts for credential abuse and privileged changes](alerts-for-credential-abuse-and-privileged-changes.md)
 - [ ] Map priority detections to MITRE ATT&CK
 - [ ] Test and tune alerts using representative events
 
