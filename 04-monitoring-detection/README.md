@@ -13,7 +13,7 @@
 
 - [x] [Develop alerts for credential abuse and privileged changes](alerts-for-credential-abuse-and-privileged-changes.md)
 - [x] [Map priority detections to MITRE ATT&CK](map-priority-detections-to-mitre-attack.md)
-- [ ] Test and tune alerts using representative events
+- [x] [Test and tune alerts using representative events](test-and-tune-alerts-using-representative-events.md)
 
 ## Triage and coverage
 
