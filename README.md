@@ -12,6 +12,7 @@ A checklist for building a cybersecurity program from scratch.
 ### 2026-12-11 · Monitoring and Detection
 
 - [Develop alerts for credential abuse and privileged changes](04-monitoring-detection/alerts-for-credential-abuse-and-privileged-changes.md) · Link identity and service audit events to an actionable alert.
+- [Map priority detections to MITRE ATT&CK](04-monitoring-detection/map-priority-detections-to-mitre-attack.md) · Ground each technique entry in a deployed rule and verified events.
 
 ### 2026-12-10 · Governance and Risk
 
